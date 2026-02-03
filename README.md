@@ -171,7 +171,7 @@
             fill="#ff7aa2"/>
     </svg>
 
-    <h1>Tenten Will you be my valentine?</h1>
+    <h1>Omi Kumari Will you be my galentine?</h1>
 
     <section class="button-zone" id="zone">
       <button id="yesBtn">Yes</button>
